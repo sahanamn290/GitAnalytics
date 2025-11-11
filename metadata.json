@@ -1,0 +1,5 @@
+{
+  "name": "GitHub Analytics Dashboard",
+  "description": "An application to search for a GitHub user and display their profile analytics, including repository languages and starred repositories.",
+  "requestFramePermissions": []
+}
